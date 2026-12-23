@@ -1,23 +1,12 @@
 :root {
-  --bg: #ffffff;
-  --fg: #202124;
-  --muted: #5f6368;
-  --border: #dadce0;
-  --accent: #1a73e8;
-  --low: #d93025;
-  --track: #e8eaed;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #202124;
-    --fg: #e8eaed;
-    --muted: #9aa0a6;
-    --border: #3c4043;
-    --accent: #8ab4f8;
-    --low: #f28b82;
-    --track: #3c4043;
-  }
+  /* фирменные цвета Ghost Shell: тёмный #12071F, жёлтый #F5C542, красный #FF3131 */
+  --bg: #12071f;
+  --fg: #f7f2ff;
+  --muted: #b8a8d8;
+  --border: #3b2a5c;
+  --accent: #f5c542;
+  --low: #ff3131;
+  --track: #261640;
 }
 
 body {
